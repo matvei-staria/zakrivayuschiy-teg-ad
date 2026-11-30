@@ -66,6 +66,7 @@
 .card__media {
   position: relative;
   border-block: 2px solid var(--accent-color, #000);
+  overflow: hidden;
 }
 
 .card__image {
