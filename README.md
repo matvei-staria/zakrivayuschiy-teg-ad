@@ -45,3 +45,5 @@ python -m http.server 8000
 ## Публикация
 
 Адрес GitHub Pages после включения публикации: https://matvei-staria.github.io/zakrivayuschiy-teg-ad/
+
+В настройках репозитория откройте **Settings → Pages → Build and deployment → Source** и выберите **GitHub Actions**. Файл `.github/workflows/pages.yml` публикует страницу при изменении `main`; повторный запуск доступен через **Actions → Deploy GitHub Pages → Run workflow**.

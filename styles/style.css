@@ -284,13 +284,19 @@
 }
 
 @media (width <= 375px) {
+  .header__logo {
+    font-size: 13.0667vw;
+  }
+
   .card__label {
     inset-inline-end: 11px;
   }
 
   .save-button {
     flex-direction: column;
+    max-inline-size: calc(100% - 20px);
     padding-inline: 18px;
+    font-size: clamp(12px, 3.6364vw + 0.3636px, 14px);
   }
 
   .save-button .button__icon {
@@ -300,16 +306,5 @@
 
   .save-dialog {
     padding-inline: 40px;
-  }
-}
-
-@media (width < 375px) {
-  .header__logo {
-    font-size: 13.0667vw;
-  }
-
-  .save-button {
-    max-inline-size: calc(100% - 20px);
-    font-size: 12px;
   }
 }
